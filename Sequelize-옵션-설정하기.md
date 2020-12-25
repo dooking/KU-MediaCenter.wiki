@@ -16,6 +16,8 @@ sequelize = new Sequelize(
     config.database,
     config.username,
     config.password,
+
+
     {
       host: config.host,   // host 주소
       dialect: 'mysql',    // db 종류
@@ -25,3 +27,7 @@ sequelize = new Sequelize(
     config
   );
 ```
+
+> 참고 자료  
+
+https://sequelize.org/master/manual/getting-started.html
